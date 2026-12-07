@@ -1,0 +1,6 @@
+name = "doubao-nobel-ngs-dna-sequencing-chemistry-skill"
+version = "0.1.0"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
